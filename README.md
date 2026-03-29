@@ -1,0 +1,39 @@
+# CloudOps CLI 1
+
+> Cloud operations CLI for AWS/GCP/Azure with resource management and cost reporting
+
+## ✨ Features
+- User authentication with JWT
+- CRUD operations for main resources
+- RESTful API with proper status codes
+- Database migrations and seed data
+- Docker containerization
+
+## 🧰 Tech Stack
+Python, Click, Rich, SQLite
+
+## 🏗️ Architecture
+Backend service with Python, frontend user interface, and database persistence
+
+## 🚀 Quick Start
+
+### Prerequisites
+- Docker & Docker Compose
+- SQLite / PostgreSQL
+
+### Setup
+
+```bash
+# Clone the repository
+git clone https://github.com/elitsuri/cloudops-cli-1
+cd cloudops-cli-1
+
+# Copy environment variables
+cp .env.example .env
+```
+
+### Run
+
+```bash
+docker compose up --build
+```
